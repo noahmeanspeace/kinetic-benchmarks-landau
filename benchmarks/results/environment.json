@@ -1,0 +1,29 @@
+{
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "matplotlib": "3.11.2",
+  "threads": 1,
+  "k": [
+    0.3,
+    0.5,
+    0.8,
+    1.0
+  ],
+  "r": [
+    9,
+    17,
+    33,
+    65
+  ],
+  "tau_end": 64,
+  "dt_output": 0.05,
+  "initial_H": [
+    0,
+    2,
+    3
+  ],
+  "time": "median of 3 sequential warm-environment runs per tuple, seconds",
+  "peak": "tracemalloc peak of separate solve, excluding existing operator and interpreter"
+}

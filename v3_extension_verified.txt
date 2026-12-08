@@ -1,0 +1,11 @@
+raw Hankel determinants [1, 3/4, 3/4, 19/8, 1311/32, 173259/32]
+mixture b_n^2, n=1,...,4 [4/3, 19/6, 207/38, 3348/437]
+k=[0.3000 +/- 1e-9] a=[0.1000 +/- 1e-9] exterior<[0.4842574 +/- 7.54e-9] leaves=141 crossings=[('213/256', '27/32', 1)] zeros=2
+  direct integral root [-0.012620368421117157387 +/- 5.36e-22] + [1.159846480591913796948 +/- 2.23e-22]j
+k=0.5000 a=[0.3500 +/- 3e-9] exterior<[0.4666982 +/- 4.72e-8] leaves=68 crossings=[('33/32', '9/8', 1)] zeros=2
+  direct integral root [-0.153359466909604834093 +/- 1.73e-22] + [1.415661888604536429792 +/- 4.45e-22]j
+k=[0.8000 +/- 1e-9] a=[0.7000 +/- 3e-9] exterior<[0.3771744 +/- 4.09e-8] leaves=37 crossings=[('51/32', '27/16', 1)] zeros=2
+  direct integral root [-0.534552361597594300341 +/- 4.43e-22] + [1.799899318256291030288 +/- 2.38e-22]j
+k=1.000 a=1.000 exterior<[0.3673168 +/- 2.27e-8] leaves=34 crossings=[('15/8', '33/16', 1)] zeros=2
+  direct integral root [-0.851330458692056151626 +/- 4.13e-22] + [2.045904865690624594345 +/- 3.41e-22]j
+PASS: direct Laplace disks, independent ray counts, exact mixture coefficients

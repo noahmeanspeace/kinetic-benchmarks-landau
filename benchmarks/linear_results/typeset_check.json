@@ -1,0 +1,24 @@
+{
+  "linear_preview.tex": {
+    "pdf_bytes": 88110,
+    "overfull_boxes": 0,
+    "undefined_references": 0,
+    "verified_bibitems": [
+      "parker",
+      "issan"
+    ],
+    "source_sha256": "795a5bf361663683a398ecd9ded9874b0e17db72f81138665012de94bfb0955b",
+    "log_sha256": "84f76ac5f86570d636284dfd1659de08dad24f2aa5ea81c8507686a5abbc6d49"
+  },
+  "manuscript.tex": {
+    "pdf_bytes": 302134,
+    "overfull_boxes": 0,
+    "undefined_references": 0,
+    "verified_bibitems": [
+      "parker",
+      "issan"
+    ],
+    "source_sha256": "df5a245edff3b70bf18b576cc6ecc970fbcb42a221a31987811d75f0a34ff998",
+    "log_sha256": "bf9efd89d3207fe65215ddc4d5ef62e96671c84c8a65285dad2e7d3656fc3f8b"
+  }
+}

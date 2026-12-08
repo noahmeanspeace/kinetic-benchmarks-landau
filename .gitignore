@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# LaTeX build junk (must never reach the public repo)
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.toc
+*.lof
+*.lot
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Local caches and secrets
+.env
+*.sqlite3
+*.lock
+
+# Safety exclusions (SCI_Auto)
+.env.*
+*.tex
+NEED_FROM_USER.md
+compile_qa_report.md
+*_preview.png

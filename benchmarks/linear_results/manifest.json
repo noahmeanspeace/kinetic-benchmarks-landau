@@ -1,0 +1,23 @@
+{
+  "protocol_sha256": "4d4a0391b164438ca9b85e8c9ec2851dbe51e1ecab31ae2ea80a81725cb5fbdd",
+  "historical_sha256": {
+    "energy_cost.pdf": "7424cbae66bde78aeaaff5b21a0b20d7d6d67ab6e4a383b0511df40218ae27b9",
+    "energy_cost.png": "8e7645d419a9e7dd7e378f2e2e8907edc1d287700d119153168f06da62bba4bf",
+    "environment.json": "506b4bbbf9bfeb7e876c1e06f63b80e64f0376ee0505e4cdbdfd458d7dcf31ea",
+    "field_errors.csv": "e565b200357be6fac11f3917035cfb51e1102f51c090b2263ff040406ce918de",
+    "kinetic_checks.csv": "c12788c2e39ee2802ae99248059a788ec27029483a21e1519ceb9bf259d59ce6",
+    "poles_and_fits.csv": "69602332b0ebc74252dee157ad784e16010095f4263efff2b88172e70c41ee4c",
+    "response_samples.csv": "d983f716dc779cee78d5ad9299b695e3a3832af96fce44414678e18b3f1206da",
+    "spectral_comparison.pdf": "76710c99aef098a384e55ce0a5072082056d76cdec5240a2faabd67c79bfddf6",
+    "spectral_comparison.png": "e9180d05da5f972654b688640823bf5d7d6ecc87d29543abd4d4f1f4cdfa36d8",
+    "time_response.pdf": "e1508aaec5761f9031ccf575b2b22216cd84f469c8ea2a73147e7199a1450536",
+    "time_response.png": "03cd78063fbb1ee587e25508949104e3f96031de04b9d2b2a522885eec56ccff",
+    "traces.npz": "90ed943c0e1560652df91f4e76d88b198c3ad0e855f59ef049c597df0c57b582",
+    "walltime_memory.csv": "78efd4163c7e189c40d408895e71625ec6bef80e25e15d0c256394ff242180b9"
+  },
+  "python": "3.11.9",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "blas_threads": 1
+}

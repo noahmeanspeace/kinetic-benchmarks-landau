@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "physical_time": "omega_p t",
+  "scaled_time": "tau=abs(k)t",
+  "N": [
+    69,
+    133
+  ],
+  "ks": [
+    0.3,
+    0.5,
+    0.8,
+    1
+  ],
+  "initial_H": [
+    0,
+    2,
+    3
+  ],
+  "windows": [
+    12,
+    64
+  ],
+  "dtau": 0.05,
+  "protected": [
+    0,
+    1,
+    2
+  ],
+  "train_k": [
+    0.3,
+    0.8
+  ],
+  "train_H": [
+    0,
+    2
+  ],
+  "holdout_k": [
+    0.5,
+    1
+  ],
+  "role": "H3 at the training k is a separate initial-condition holdout.",
+  "objective": "One setting per family shared across both dimensions. Minimize maximum historical window-relative field Linf over 2 wave numbers x 2 initial conditions x 2 windows x 2 dimensions. Infinite score for any nonfinite or failed training cell. Ties follow listed Cartesian product order. Freeze winners before evaluating remaining cells. No manual refinement.",
+  "grids": {
+    "LB": {
+      "nu": [
+        0,
+        0.0001,
+        0.0003,
+        0.001,
+        0.003,
+        0.01,
+        0.03,
+        0.1
+      ]
+    },
+    "filter": {
+      "p": [
+        4,
+        8,
+        18,
+        36
+      ],
+      "eta": [
+        0.3,
+        1,
+        3,
+        10,
+        36,
+        100
+      ]
+    },
+    "combined": {
+      "nu": [
+        0.0003,
+        0.003,
+        0.03
+      ],
+      "p": [
+        8,
+        36
+      ],
+      "eta": [
+        1,
+        10,
+        100
+      ]
+    },
+    "cubic": {
+      "eta": [
+        0.3,
+        1,
+        3,
+        10,
+        36
+      ]
+    }
+  },
+  "formula": "Physical rates for j>=3. LB=nu*j; filter=eta*(j/J)^p; combined=sum; cubic=eta*j*(j-1)*(j-2)/(J*(J-1)*(J-2)); J=N-1. Divide by abs(k) only in scaled time.",
+  "frozen": {
+    "LB": {
+      "nu": 0.001
+    },
+    "continuous36": {
+      "p": 36,
+      "eta": 720
+    },
+    "kick36": {
+      "p": 36,
+      "chi": 36,
+      "dt_physical": 0.05
+    },
+    "IssanCubic": {
+      "eta": 1.31
+    },
+    "IssanFilter": {
+      "eta": 7.56,
+      "p": 36
+    }
+  },
+  "metrics": "Save all grid component scores, failures, train and holdout aggregates. Finalists and frozen: instantaneous field, budget, H0 physical fit at t=[4,14], visible pole closest to continued kinetic frequency, physical spectral abscissa, density transfer on historical grid, median 3 batch wall times, traced peak, state and operator size. Kicks observed immediately after kicks at coincident samples; continuous interkick output. All relative errors use the kinetic trace for that IC, k and window."
+}
+

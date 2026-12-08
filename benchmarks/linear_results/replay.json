@@ -1,0 +1,50 @@
+{
+  "isolated_python": true,
+  "staged_inputs": [
+    "benchmark.py",
+    "kinetic.py",
+    "models.py",
+    "linear_revision.py",
+    "linear_report.py",
+    "linear_validation.py",
+    "linear_protocol.json",
+    "results/traces.npz"
+  ],
+  "bitwise_equal_arrays": 369,
+  "deterministic_csv": {
+    "grid_cells": {
+      "rows": 2640,
+      "sha256": "b9e2bb52ada8d4eeb88836eab79a90c6e7c0d4685af551377e646140de2fe860"
+    },
+    "grid_scores": {
+      "rows": 55,
+      "sha256": "e1c98860c6db3e71115a01711b6b03bdfe7023e72c5f2307b3d882efa3caece4"
+    },
+    "fields": {
+      "rows": 552,
+      "sha256": "310857913565ff03f99a0a8368dd410958f76236e219febdbe753bc996b01ff5"
+    },
+    "spectra": {
+      "rows": 92,
+      "sha256": "2c93ab619d55d3427977cf93b03a7947be89ce65b45f0ae33d4b592c9d311b53"
+    },
+    "transfers": {
+      "rows": 9108,
+      "sha256": "aceaffa0624015e0ba4b8eee27c9dd5cb0ccc86e0078b57ca79c301918939678"
+    },
+    "historical_checks": {
+      "rows": 24,
+      "sha256": "5d3ca37422493fb2bc67d3c37503440b3e487c7a10cb05cf6cedeeee3df1a3d4"
+    },
+    "reference_resolution": {
+      "rows": 48,
+      "sha256": "14b5aad024560c95de5e4e9b1b1547911c85dc25d9efe90b6d6296cf85ed06a9"
+    },
+    "kick_validation": {
+      "rows": 4,
+      "sha256": "fffab18389f33ba184be9f7b8cf939f6f6d9c936825b7177b534326c0dbc5610"
+    }
+  },
+  "cost_rows": 96,
+  "timings": "Profiled independently, excluded from equality."
+}

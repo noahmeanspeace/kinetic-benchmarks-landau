@@ -1,0 +1,33 @@
+{
+  "LB": {
+    "candidate": "LB06",
+    "params": {
+      "nu": 0.01
+    },
+    "training_max": 0.04678708487380787
+  },
+  "filter": {
+    "candidate": "filter11",
+    "params": {
+      "p": 8,
+      "eta": 36
+    },
+    "training_max": 7.487574024637605e-08
+  },
+  "combined": {
+    "candidate": "combined03",
+    "params": {
+      "nu": 0.0003,
+      "p": 8,
+      "eta": 100
+    },
+    "training_max": 0.001510323880447277
+  },
+  "cubic": {
+    "candidate": "cubic03",
+    "params": {
+      "eta": 3
+    },
+    "training_max": 0.00013109623460782276
+  }
+}

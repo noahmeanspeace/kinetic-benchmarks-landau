@@ -1,0 +1,5 @@
+k = 0.3 a = 0.1 root with positive Im(p) = [-0.012620368421117157 +/- 4.87e-19] + [1.159846480591913797 +/- 1.52e-19]j enclosed count = [2.0000 +/- 3e-9] accepted arcs = 4128
+k = 0.5 a = 0.35 root with positive Im(p) = [-0.153359466909604834 +/- 1.94e-19] + [1.415661888604536430 +/- 3.09e-19]j enclosed count = [2.0000 +/- 3e-9] accepted arcs = 1002
+k = 0.8 a = 0.7 root with positive Im(p) = [-0.534552361597594300 +/- 4.41e-19] + [1.799899318256291030 +/- 3.88e-19]j enclosed count = [2.0000 +/- 3e-9] accepted arcs = 288
+k = 1 a = 1 root with positive Im(p) = [-0.851330458692056152 +/- 4.75e-19] + [2.045904865690624594 +/- 4.46e-19]j enclosed count = [2.0000 +/- 3e-9] accepted arcs = 250
+PASS: conjugate pair exhausts Re(p) >= -a in all listed cases.
